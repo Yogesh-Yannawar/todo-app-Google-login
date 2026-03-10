@@ -2,7 +2,7 @@
 
 A beautiful, production-ready Todo List app built with Angular 17 Standalone Components, Firebase Authentication, and Firebase Realtime Database.
 
-![online link](https://todo-app1632.netlify.app)
+[Live Demo](https://todo-app1632.netlify.app)
 
 ---
 
